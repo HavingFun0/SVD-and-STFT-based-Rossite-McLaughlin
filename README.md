@@ -1,6 +1,6 @@
 # Spectroscopic Transit Obliquity Analysis
 
-This repository contains a research-oriented Python workflow for simulating and analyzing high-resolution spectroscopic transit observations. The project focuses on stellar rotation, center-to-limb variation, transit geometry, and projected spin-orbit obliquity using short-time Fourier transform (STFT) and singular value decomposition (SVD) methods.
+This repository contains a Python workflow for simulating and analyzing high-resolution spectroscopic transit observations. The project focuses on estimating RV and R of transit spectroscopy time series given stellar rotation (vsini), center-to-limb variation, transit geometry (impact parameter and projected obliquity), using short-time Fourier transform (STFT) and singular value decomposition (SVD) methods.
 
 The code is designed for exploratory scientific analysis in Jupyter notebooks while keeping the core numerical routines organized in reusable Python modules.
 
@@ -21,7 +21,7 @@ The repository provides tools to:
 ├── SVD_obliquean.ipynb      # M ed notebook for SVD-based obliquity analysis  
 ├── stft_routi.an.py         # STFT data structures, scoring, kernel recovery, and SVD utilities
 ├── transit_simulation.py    # Transit geometry and synthetic spectral transit simulation routines
-├  utils.py                 # Spectral broadening and velocity-shift helper functions
+├── utils.py                 # Spectral broadening and velocity-shift helper functions
 └── data/                          # Input data direct
 ```
 
@@ -50,7 +50,6 @@ STFT-based analysis tools, including:
 
 - construction of STFT data and model blocks;
 - velocity-dependent scoring against model components;
-- kernel reconstruction from STFT coefficients;
 - truncated SVD decomposition of spectral blocks.
 
 ### `SVD_obliquity.ipynb`
